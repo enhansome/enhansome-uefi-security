@@ -133,11 +133,11 @@
             "id": 111702516,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T12:23:46Z",
-            "open_issues": 32,
+            "last_commit": "2026-11-30T16:20:04Z",
+            "open_issues": 30,
             "owner": "rust-osdev",
             "repo": "uefi-rs",
-            "stars": 1683,
+            "stars": 1684,
             "topics": [
               "osdev",
               "rust",
@@ -162,7 +162,7 @@
             "open_issues": 1,
             "owner": "Kostr",
             "repo": "UEFI-Lessons",
-            "stars": 379,
+            "stars": 380,
             "topics": [
               "edk2",
               "edk2-training",
@@ -214,8 +214,8 @@
             "id": 184125224,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-26T05:00:52Z",
-            "open_issues": 20,
+            "last_commit": "2026-11-30T08:14:58Z",
+            "open_issues": 19,
             "owner": "tianocore",
             "repo": "edk2-libc",
             "stars": 142,
@@ -461,7 +461,7 @@
             "open_issues": 10,
             "owner": "ufrisk",
             "repo": "pcileech",
-            "stars": 8018,
+            "stars": 8017,
             "topics": []
           },
           "first_seen": "2026-08-28T20:48:50.598Z"
@@ -482,7 +482,7 @@
             "open_issues": 146,
             "owner": "qilingframework",
             "repo": "qiling",
-            "stars": 6206,
+            "stars": 6205,
             "topics": [
               "analysis",
               "binary",
@@ -515,7 +515,7 @@
             "open_issues": 26,
             "owner": "LongSoft",
             "repo": "UEFITool",
-            "stars": 5818,
+            "stars": 5819,
             "topics": []
           },
           "first_seen": "2026-08-28T20:48:50.598Z"
@@ -533,7 +533,7 @@
             "language": "Python",
             "license": "GPL-2.0",
             "last_commit": "2026-11-24T01:03:24Z",
-            "open_issues": 43,
+            "open_issues": 44,
             "owner": "chipsec",
             "repo": "chipsec",
             "stars": 3335,
@@ -563,7 +563,7 @@
             "open_issues": 21,
             "owner": "Mattiwatti",
             "repo": "EfiGuard",
-            "stars": 2590,
+            "stars": 2591,
             "topics": [
               "bootkit",
               "driver",
@@ -589,11 +589,11 @@
             "id": 111702516,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T12:23:46Z",
-            "open_issues": 32,
+            "last_commit": "2026-11-30T16:20:04Z",
+            "open_issues": 30,
             "owner": "rust-osdev",
             "repo": "uefi-rs",
-            "stars": 1683,
+            "stars": 1684,
             "topics": [
               "osdev",
               "rust",
@@ -618,7 +618,7 @@
             "open_issues": 76,
             "owner": "dscharrer",
             "repo": "innoextract",
-            "stars": 1426,
+            "stars": 1427,
             "topics": [
               "boost",
               "c-plus-plus",
@@ -647,7 +647,7 @@
             "open_issues": 0,
             "owner": "REhints",
             "repo": "efiXplorer",
-            "stars": 1151,
+            "stars": 1152,
             "topics": [
               "efi-guid",
               "efi-protocols",
@@ -720,7 +720,7 @@
             "open_issues": 8,
             "owner": "SamuelTulach",
             "repo": "efi-memory",
-            "stars": 583,
+            "stars": 584,
             "topics": []
           },
           "first_seen": "2026-08-28T20:48:50.598Z"
@@ -870,8 +870,8 @@
             "id": 690799710,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T06:53:13Z",
-            "open_issues": 86,
+            "last_commit": "2026-11-30T14:31:39Z",
+            "open_issues": 83,
             "owner": "intel",
             "repo": "tsffs",
             "stars": 337,
@@ -1292,7 +1292,7 @@
             "open_issues": 8,
             "owner": "ValdikSS",
             "repo": "Super-UEFIinSecureBoot-Disk",
-            "stars": 847,
+            "stars": 846,
             "topics": [
               "bootable-usb",
               "gpt",
@@ -1354,7 +1354,7 @@
             "open_issues": 4,
             "owner": "Wack0",
             "repo": "CVE-2022-21894",
-            "stars": 354,
+            "stars": 355,
             "topics": [
               "cve-2022-21894",
               "cve-2023-24932",
@@ -1673,7 +1673,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:39:00.020Z",
+    "last_updated": "2026-11-30T22:19:39.978Z",
     "original_repository_info": {
       "archived": false,
       "description": "👓A collection of papers/tools/exploits for UEFI security.",
